@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:00:12",
+  "generatedAt": "2026-12-16T17:00:23",
   "libraryName": "ספריית אליאב",
   "books": [
     {
@@ -841,7 +841,7 @@
         "נוער",
         "פנטזיה ומד\"ב"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "1071",
@@ -853,7 +853,7 @@
         "נוער",
         "פנטזיה ומד\"ב"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "1072",
@@ -2086,7 +2086,7 @@
         "עברית",
         "ילדים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "457",
@@ -4842,7 +4842,7 @@
         "נוער",
         "קומיקס"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "1407",
@@ -5941,7 +5941,7 @@
         "נוער",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "1496",
@@ -11189,7 +11189,7 @@
         "ילדים",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "1959",
@@ -12004,7 +12004,7 @@
         "ילדים",
         "פנטזיה ומד\"ב"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "2030",
@@ -16239,7 +16239,7 @@
         "ילדים",
         "ספרות יפה"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "2414",
@@ -19817,7 +19817,7 @@
         "מבוגרים",
         "פנטזיה ומד\"ב"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "2750",
@@ -21439,7 +21439,7 @@
         "נוער",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "2896",
@@ -21625,7 +21625,7 @@
         "מבוגרים",
         "פנטזיה ומד\"ב"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "2912",
@@ -26748,7 +26748,7 @@
         "מבוגרים",
         "ספרות יפה"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "3398",
@@ -27638,7 +27638,7 @@
         "נוער",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "3515",
@@ -28385,7 +28385,7 @@
         "ילדים",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "3610",
@@ -28857,7 +28857,7 @@
         "עברית",
         "ילדים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "3654",
@@ -28907,7 +28907,7 @@
         "נוער",
         "ספרות יפה"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "3664",
@@ -32980,7 +32980,7 @@
         "נוער",
         "פנטזיה ומד\"ב"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "5023",
@@ -34220,7 +34220,7 @@
         "נוער",
         "פנטזיה ומד\"ב"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "5130",
@@ -34787,7 +34787,7 @@
         "ילדים",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "5180",
@@ -35398,7 +35398,7 @@
         "מבוגרים",
         "פנטזיה ומד\"ב"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "5234",
@@ -41474,7 +41474,7 @@
         "מבוגרים",
         "פנטזיה ומד\"ב"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "5884",
@@ -45440,7 +45440,7 @@
         "נוער",
         "פנטזיה ומד\"ב"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "6241",
@@ -45465,7 +45465,7 @@
         "נוער",
         "פנטזיה ומד\"ב"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "6243",
@@ -45540,7 +45540,7 @@
         "נוער",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "6249",
@@ -47501,7 +47501,7 @@
         "מבוגרים",
         "ספרות יפה"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "6414",
@@ -48515,7 +48515,7 @@
         "מבוגרים",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "6503",
@@ -50256,7 +50256,7 @@
         "ילדים",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "6652",
@@ -51730,7 +51730,7 @@
         "מבוגרים",
         "ספרות יפה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "6772",
@@ -54509,7 +54509,7 @@
         "מבוגרים",
         "ספרות יפה"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "7004",
@@ -59453,7 +59453,7 @@
         "נוער",
         "פנטזיה ומד\"ב"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "7419",
@@ -59465,7 +59465,7 @@
         "ילדים",
         "ביוגרפיה"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "7420",
@@ -59683,7 +59683,7 @@
         "ילדים",
         "פנטזיה ומד\"ב"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "7438",
@@ -59719,7 +59719,7 @@
         "ילדים",
         "פנטזיה ומד\"ב"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "7442",
@@ -66402,7 +66402,7 @@
         "עברית",
         "ילדים"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "38",
@@ -67371,7 +67371,7 @@
         "ילדים",
         "קומיקס"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "148",
@@ -68182,7 +68182,7 @@
         "עברית",
         "מבוגרים"
       ],
-      "status": "out"
+      "status": "available"
     },
     {
       "id": "229",
@@ -69946,7 +69946,7 @@
         "עברית",
         "ילדים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "340",
@@ -71550,7 +71550,7 @@
         "עברית",
         "מבוגרים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "566",
@@ -72288,7 +72288,7 @@
         "עברית",
         "מבוגרים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "657",
@@ -73166,7 +73166,7 @@
         "עברית",
         "מבוגרים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "713",
@@ -73199,7 +73199,7 @@
         "עברית",
         "מבוגרים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "716",
@@ -73254,7 +73254,7 @@
         "עברית",
         "מבוגרים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "721",
@@ -73451,7 +73451,7 @@
         "קומיקס",
         "מבוגרים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "739",
@@ -73586,7 +73586,7 @@
         "עברית",
         "ילדים"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "751",
@@ -74441,6 +74441,120 @@
         "ילדים"
       ],
       "status": "out"
+    },
+    {
+      "id": "827",
+      "title": "The spirit catches you and you fall down",
+      "author": "Anne Fadman",
+      "publisher": "",
+      "genre": [
+        "אנגלית",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "828",
+      "title": "ברייטון רוק",
+      "author": "גראהם גרין",
+      "publisher": "ספרי חמד",
+      "genre": [
+        "עברית",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "829",
+      "title": "Memoirs of a Geisha",
+      "author": "Arthur Golden",
+      "publisher": "Vintage books",
+      "genre": [
+        "אנגלית",
+        "ספרות יפה",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "830",
+      "title": "אלטנוילנד - מדינת היהודים",
+      "author": "בנימין זאב הרצל",
+      "publisher": "",
+      "genre": [
+        "עברית",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "831",
+      "title": "וואבי סאבי החוכמה היפנית למצוא שמחה בדברים הקטנים",
+      "author": "בת' קמפטון",
+      "publisher": "תכלת",
+      "genre": [
+        "עברית",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "832",
+      "title": "שוגון כרך א",
+      "author": "ג'יימס קלאוול",
+      "publisher": "זמורה ביתן מוציאים לאור",
+      "genre": [
+        "עברית",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "833",
+      "title": "שוגון כרך ב",
+      "author": "ג'יימס קלאוול",
+      "publisher": "זמורה ביתן מוציאים לאור",
+      "genre": [
+        "עברית",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "834",
+      "title": "Snow falling on cedars",
+      "author": "David Guterson",
+      "publisher": "HARCOURT BRACE",
+      "genre": [
+        "אנגלית",
+        "ספרות יפה",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "835",
+      "title": "The magician's wife",
+      "author": "Brian Moore",
+      "publisher": "Dutton",
+      "genre": [
+        "אנגלית",
+        "ספרות יפה",
+        "מבוגרים"
+      ],
+      "status": "available"
+    },
+    {
+      "id": "836",
+      "title": "רודפתסערה",
+      "author": "פול סטיורט וכריס רידל",
+      "publisher": "עם עובד",
+      "genre": [
+        "עברית",
+        "ילדים",
+        "נוער"
+      ],
+      "status": "available"
     }
   ]
 }
