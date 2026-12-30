@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:30:08",
+  "generatedAt": "2026-12-30T18:00:09",
   "libraryName": "ספריית אליאב",
   "books": [
     {
@@ -73685,7 +73685,7 @@
         "עברית",
         "נוער"
       ],
-      "status": "available"
+      "status": "out"
     },
     {
       "id": "760",
